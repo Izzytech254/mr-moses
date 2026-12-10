@@ -37,8 +37,8 @@ export default function HeroSection() {
         className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-slate-900/45 via-transparent to-slate-900/35"
       />
 
-      {/* Layer 3 (z-20): Foreground Split — Classic Serif Identity (Left) + Trophy Cut-Out Portrait (Right) */}
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+      {/* Layer 3 (z-20): Foreground Split — Classic Serif Identity (Left) + Enlarged Trophy Cut-Out Portrait (Right) */}
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
         {/* Left Column: Clean White Serif Name & Two-Line Appointment */}
         <div className="lg:col-span-6 pb-8 sm:pb-16 lg:pb-36 space-y-3">
           <h1 className="font-[family-name:var(--font-playfair)] text-[clamp(2.3rem,4.3vw,3.55rem)] font-bold tracking-tight leading-[1.1] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
@@ -51,7 +51,7 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Right Column: Prominent Digitally Fit Trophy Cut-Out Portrait Flush at Bottom */}
+        {/* Right Column: Enlarged Digitally Fit Trophy Cut-Out Portrait Flush at Bottom */}
         <div className="lg:col-span-6 flex justify-center lg:justify-end self-end">
           <Image
             src="/images/hero-portrait.png"
@@ -59,9 +59,9 @@ export default function HeroSection() {
             width={900}
             height={1200}
             priority
-            sizes="(max-width: 1024px) 380px, 560px"
+            sizes="(max-width: 1024px) 440px, 660px"
             referrerPolicy="no-referrer"
-            className="w-[310px] sm:w-[410px] lg:w-[500px] xl:w-[560px] max-h-[86dvh] h-auto object-contain object-bottom drop-shadow-[0_14px_32px_rgba(15,23,42,0.45)] select-none"
+            className="w-[350px] sm:w-[460px] lg:w-[590px] xl:w-[660px] max-h-[93dvh] h-auto object-contain object-bottom drop-shadow-[0_14px_32px_rgba(15,23,42,0.45)] select-none"
           />
         </div>
       </div>

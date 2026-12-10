@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import {
-  Kaushan_Script,
+  Lobster,
   Playfair_Display,
   Plus_Jakarta_Sans,
 } from 'next/font/google';
@@ -9,7 +9,7 @@ import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import PageTransition from '@/components/PageTransition';
 
-const kaushanScript = Kaushan_Script({
+const lobsterScript = Lobster({
   subsets: ['latin'],
   weight: ['400'],
   variable: '--font-script',
@@ -59,7 +59,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${kaushanScript.variable} ${playfairDisplay.variable} ${plusJakarta.variable}`}
+      className={`${lobsterScript.variable} ${playfairDisplay.variable} ${plusJakarta.variable}`}
     >
       <body
         suppressHydrationWarning

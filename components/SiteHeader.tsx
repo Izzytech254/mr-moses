@@ -52,11 +52,11 @@ export default function SiteHeader() {
         <Link
           href="/"
           onClick={() => setMobileOpen(false)}
-          aria-label="Dr. Moses Mutua Home"
+          aria-label="Moses Home"
           className="inline-flex items-center shrink-0"
         >
-          <span className="font-[family-name:var(--font-script)] text-[1.75rem] sm:text-[2.05rem] font-normal tracking-tight text-[#F15A24] leading-none whitespace-nowrap select-none">
-            Moses Mutua
+          <span className="font-[family-name:var(--font-script)] text-[2rem] sm:text-[2.35rem] font-normal tracking-tight text-[#F15A24] leading-none whitespace-nowrap select-none">
+            Moses
           </span>
         </Link>
 
