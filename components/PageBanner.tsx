@@ -21,7 +21,7 @@ export default function PageBanner({
               {eyebrow}
             </span>
           </div>
-          <h1 className="font-[family-name:var(--font-playfair)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
+          <h1 className="font-[family-name:var(--font-serif)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
             {title}
           </h1>
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">

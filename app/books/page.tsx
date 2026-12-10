@@ -71,14 +71,14 @@ export default function BooksPage() {
               <p className="text-xs font-bold uppercase tracking-widest text-[#F15A24]">
                 Central Message
               </p>
-              <blockquote className="font-[family-name:var(--font-playfair)] text-xl sm:text-2xl font-bold leading-snug">
+              <blockquote className="font-[family-name:var(--font-serif)] text-xl sm:text-2xl font-bold leading-snug">
                 “{BOOK_DATA.centralMessage}”
               </blockquote>
             </div>
 
             {/* Key Themes */}
             <div className="bg-[#F8FAFC] rounded-2xl p-6 sm:p-8 space-y-4 border border-slate-200">
-              <h3 className="font-[family-name:var(--font-playfair)] text-lg font-bold text-[#0F172A] flex items-center gap-2">
+              <h3 className="font-[family-name:var(--font-serif)] text-lg font-bold text-[#0F172A] flex items-center gap-2">
                 <BookOpen className="w-5 h-5 text-[#F15A24]" aria-hidden="true" />
                 Inside the Manuscript
               </h3>

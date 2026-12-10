@@ -84,7 +84,7 @@ export default function ContactPage() {
 
             {/* Social Links Card */}
             <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-xs space-y-4">
-              <h3 className="font-[family-name:var(--font-playfair)] text-lg font-bold text-[#0F172A]">
+              <h3 className="font-[family-name:var(--font-serif)] text-lg font-bold text-[#0F172A]">
                 Official Profiles &amp; Web
               </h3>
               <div className="space-y-3">

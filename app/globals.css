@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 
 @theme inline {
-  --font-display: var(--font-playfair), Georgia, serif;
+  --font-display: var(--font-serif), Georgia, serif;
   --font-script: var(--font-script), cursive;
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --color-brand-orange: #F15A24;

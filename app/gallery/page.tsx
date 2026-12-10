@@ -25,7 +25,7 @@ export default function GalleryPage() {
             </span>
           </div>
 
-          <h1 className="font-[family-name:var(--font-playfair)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
+          <h1 className="font-[family-name:var(--font-serif)] text-3xl sm:text-5xl font-bold tracking-tight text-white">
             Photo Gallery
           </h1>
 

@@ -1,25 +1,25 @@
 import type { Metadata } from 'next';
 import {
-  Lobster,
-  Playfair_Display,
+  PT_Serif,
   Plus_Jakarta_Sans,
+  Yellowtail,
 } from 'next/font/google';
 import './globals.css';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import PageTransition from '@/components/PageTransition';
 
-const lobsterScript = Lobster({
+const yellowtailScript = Yellowtail({
   subsets: ['latin'],
   weight: ['400'],
   variable: '--font-script',
   display: 'swap',
 });
 
-const playfairDisplay = Playfair_Display({
+const ptSerif = PT_Serif({
   subsets: ['latin'],
-  weight: ['500', '600', '700', '800'],
-  variable: '--font-playfair',
+  weight: ['400', '700'],
+  variable: '--font-serif',
   display: 'swap',
 });
 
@@ -59,7 +59,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${lobsterScript.variable} ${playfairDisplay.variable} ${plusJakarta.variable}`}
+      className={`${yellowtailScript.variable} ${ptSerif.variable} ${plusJakarta.variable}`}
     >
       <body
         suppressHydrationWarning

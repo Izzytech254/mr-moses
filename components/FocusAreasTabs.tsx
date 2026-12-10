@@ -17,7 +17,7 @@ export default function FocusAreasTabs() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2
           id="focus-areas-heading"
-          className="font-[family-name:var(--font-playfair)] text-center text-3xl sm:text-4xl font-bold text-[#F15A24] tracking-tight mb-10"
+          className="font-[family-name:var(--font-serif)] text-center text-3xl sm:text-4xl font-bold text-[#F15A24] tracking-tight mb-10"
         >
           My Agenda &amp; Focus Areas
         </h2>
@@ -65,7 +65,7 @@ export default function FocusAreasTabs() {
               transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
               className="space-y-4"
             >
-              <h3 className="font-[family-name:var(--font-playfair)] text-2xl sm:text-[1.75rem] font-bold text-[#F15A24] leading-snug">
+              <h3 className="font-[family-name:var(--font-serif)] text-2xl sm:text-[1.75rem] font-bold text-[#F15A24] leading-snug">
                 {activeArea.title}
               </h3>
               <p className="text-slate-800 text-base sm:text-[17px] font-medium leading-relaxed">

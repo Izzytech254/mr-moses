@@ -9,6 +9,7 @@ import {
   Menu,
   MessageCircle,
   Music2,
+  Star,
   X,
 } from 'lucide-react';
 import { NAV_ITEMS, SITE_PROFILE } from '@/lib/site-data';
@@ -47,16 +48,20 @@ export default function SiteHeader() {
           : 'bg-white/98 backdrop-blur-md border-b border-slate-200 shadow-xs'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[74px] flex items-center justify-between gap-4">
-        {/* Sifuna-Style Orange Brush-Script Brand Signature */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[78px] flex items-center justify-between gap-4">
+        {/* Sifuna-Style Larger Leckerli One Orange Script Wordmark with Crisp White Star Accent */}
         <Link
           href="/"
           onClick={() => setMobileOpen(false)}
           aria-label="Moses Home"
           className="inline-flex items-center shrink-0"
         >
-          <span className="font-[family-name:var(--font-script)] text-[2rem] sm:text-[2.35rem] font-normal tracking-tight text-[#F15A24] leading-none whitespace-nowrap select-none">
+          <span className="relative inline-block font-[family-name:var(--font-script)] text-[2.5rem] sm:text-[3.1rem] font-normal tracking-normal text-[#F15A24] leading-none whitespace-nowrap select-none">
             Moses
+            <Star
+              aria-hidden="true"
+              className="pointer-events-none absolute top-[0.16em] left-[0.38em] w-[0.18em] h-[0.18em] fill-white text-white"
+            />
           </span>
         </Link>
 

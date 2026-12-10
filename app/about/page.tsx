@@ -38,7 +38,7 @@ export default function AboutPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-[#F15A24]">
                 Current Appointment
               </p>
-              <p className="font-[family-name:var(--font-playfair)] font-bold text-[#0F172A] text-lg">
+              <p className="font-[family-name:var(--font-serif)] font-bold text-[#0F172A] text-lg">
                 {SITE_PROFILE.title}
               </p>
             </div>
